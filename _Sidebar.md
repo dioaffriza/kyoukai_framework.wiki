@@ -1,6 +1,6 @@
 * [Home](https://github.com/afuriza/kyoukai_framework/wiki)
 * [Getting Started](https://github.com/afuriza/kyoukai_framework/wiki/Getting-Started)
-* Compiling Project
+* [Compiling Project](https://github.com/afuriza/kyoukai_framework/wiki/Working-With-Lazarus-IDE)
   * [Working With Lazarus IDE](https://github.com/afuriza/kyoukai_framework/wiki/Working-With-Lazarus-IDE)
   * [Working With Only Free Pascal](https://github.com/afuriza/kyoukai_framework/wiki/Working-With-Only-Free-Pascal)
 * Usage
